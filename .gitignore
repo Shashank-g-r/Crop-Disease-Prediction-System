@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+datasets/
+models/
+static/uploads/
+
+.env
+.DS_Store
+Thumbs.db
+
+*.h5
+*.keras
+*.npy
